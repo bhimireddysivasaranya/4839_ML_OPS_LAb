@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated data and local experiment store
+data/raw/*.csv
+data/processed/*.csv
+data/splits/*.csv
+mlruns/
+mlflow.db
+
+# Generated artifacts (recreate with the documented commands)
+models/*.joblib
+models/selected_model.json
+reports/*.csv
+reports/*.pdf
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
